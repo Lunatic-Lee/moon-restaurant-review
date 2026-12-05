@@ -18,6 +18,7 @@ ENTRY = (
 # stored entry must not end with a newline.
 assert len(ENTRY) <= 240, "entry exceeds the 240-character limit"
 assert not ENTRY.endswith("\n"), "entry must not end with a newline"
+assert "\n" not in ENTRY, "entry must be a single line"
 
 
 def main() -> None:
